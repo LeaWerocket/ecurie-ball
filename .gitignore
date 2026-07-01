@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs / outils
+.vscode/
+.idea/
+.claude/
+
+# Photos sources brutes (non utilisées par le site — déjà copiées dans assets/img)
+/*_n.jpg
+
+# Logs / divers
+*.log
+node_modules/
